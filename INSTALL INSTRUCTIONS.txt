@@ -1,0 +1,15 @@
+America 250 Clothing Pack - X1Studios (SheriffX1)
+
+This Clothing is ADDON
+
+1) Drag and drop file 'x1america250' into resources.
+2) 'ensure x1america250' in server.cfg
+3) Restart your server.
+4) Enjoy!
+
+
+
+
+Extra Info
+1) All shirts are double sided.
+2) May add more textures in the future.
